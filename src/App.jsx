@@ -1,7 +1,7 @@
 import Home from './components/home';
 import Jobs from './components/jobs';
 import Login from './components/login';
-import NotFound from './components/notfound';
+import NotFound from './components/notFound';
 import ProtectedRoute from './components/protectedRoute';
 import DetailedJobsItem from './components/detailedJobItem';
 
